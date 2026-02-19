@@ -1,0 +1,8 @@
+
+{
+  "name": "Mohip Enterprise Pro - Windows Edition",
+  "description": "Enterprise-grade chemical trading system with real-time sync, gram-level pricing, and strict role isolation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
